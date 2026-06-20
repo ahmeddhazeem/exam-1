@@ -1,0 +1,507 @@
+
+:root {
+    --primary-color: #8b5cf6;
+    --primary-hover: #7c3aed;
+    --text-dark: #1f2937;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-dark);
+}
+
+
+.navbar {
+    z-index: 1050;
+}
+.nav-link {
+    color: #4b5563 ;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+.nav-link:hover, .dropdown:hover .nav-link {
+    color: var(--primary-color) ;
+}
+.active-link {
+    color: var(--primary-color) ;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+
+.mega-menu {
+    top: 100%;
+    margin-top: 0;
+    display: none;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+@media (min-width: 992px) {
+    .dropdown:hover .mega-menu {
+        display: block;
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.mega-links li {
+    margin-bottom: 10px;
+}
+.mega-links a {
+    text-decoration: none;
+    color: #6b7280;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+.mega-links a:hover {
+    color: var(--primary-color);
+}
+.text-purple { color: var(--primary-color); }
+
+
+.hero-section {
+    background: linear-gradient(rgba(109, 40, 217, 0.85), rgba(109, 40, 217, 0.85)), 
+                url(photos/hero-bg-img.png') 
+    background-attachment: fixed;
+}
+
+
+.max-w-4xl { max-width: 850px; }
+.max-w-2xl { max-width: 650px; }
+
+.search-card {
+    border-radius: 16px;
+}
+.search-card .form-control, .search-card .form-select {
+    padding: 10px 12px;
+    border-color: #e5e7eb;
+}
+.search-card .form-control:focus, .search-card .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+}
+
+
+.btn-search {
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 8px;
+    transition: background-color 0.2s ease, transform 0.1s;
+}
+.btn-search:hover {
+    background-color: var(--primary-hover);
+}
+.btn-search:active {
+    transform: scale(0.98);
+}
+.hero-section {
+    background: linear-gradient(rgba(109, 40, 217, 0.85), rgba(109, 40, 217, 0.85)), 
+                url('photos/hero-bg-img.png') no-repeat center center/cover;
+    background-attachment: fixed; 
+}
+
+.heading-color {
+    color: #1e1b4b ; 
+}
+
+.premium-badge {
+    background-color: #f3e8ff;
+    color: var(--primary-color);
+    font-size: 11px;
+    letter-spacing: 1px;
+    border-radius: 50px;
+}
+
+.text-purple {
+    color: var(--primary-color);
+}
+
+.bg-purple {
+    background-color: var(--primary-color) ;
+}
+
+
+.property-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 16px;
+}
+
+
+.property-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04) ;
+}
+
+.image-container {
+    height: 240px;
+}
+
+.property-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+
+.property-card:hover .property-img {
+    transform: scale(1.08);
+}
+
+
+.small-badge {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.photos-badge {
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(2px);
+    font-size: 11px;
+    border-radius: 6px;
+}
+
+.fav-btn {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    transition: background-color 0.2s;
+}
+.fav-btn:hover {
+    background-color: #f3f4f6 ;
+}
+.fav-btn:hover i {
+    color: #ef4444 ;
+    font-weight: 900; 
+}
+
+
+.btn-outline-purple {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+    border-radius: 8px;
+    transition: all 0.2s;
+}
+.btn-outline-purple:hover {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+
+.btn-view-all {
+    background-color: var(--primary-color);
+    border: none;
+    transition: background-color 0.2s, transform 0.2s;
+}
+.btn-view-all:hover {
+    background-color: var(--primary-hover);
+    transform: scale(1.03);
+}
+
+:root {
+    --primary-color: #8b5cf6;
+    --text-dark: #1e1b4b;
+    --bg-light: #f9fafb;
+}
+
+.section-main-title {
+    color: var(--text-dark);
+}
+.max-w-2xl { max-width: 650px; }
+.fs-7 { font-size: 12px; }
+
+
+.services-tabs .nav-link {
+    border: none ;
+    background: transparent;
+    color: #6b7280 ;
+    padding: 10px 24px;
+    font-weight: 500;
+    font-size: 15px;
+    border-radius: 6px 6px 0 0 ;
+    margin-bottom: -1px;
+    transition: all 0.2s ease;
+}
+
+
+.services-tabs .nav-link:hover {
+    color: var(--primary-color) ;
+}
+
+
+.services-tabs .nav-link.active {
+    background-color: #f5f3ff ;
+    color: var(--primary-color) ;
+    border-bottom: 3px solid var(--primary-color) ;
+    font-weight: 600;
+}
+
+
+.services-tabs .nav-link.active::after {
+    display: none ;
+}
+
+
+.icon-box {
+    background-color: #f5f3ff;
+    color: var(--primary-color);
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.bg-purple-light {
+    background-color: #f5f3ff;
+}
+.text-purple {
+    color: var(--primary-color) ;
+}
+
+
+.floating-badge {
+    z-index: 10;
+    border: 1px solid #f3f4f6;
+}
+
+:root {
+    --success-color: #00a854;
+    --success-hover: #008f47;
+    --success-bg-light: #e6f7ed;
+}
+
+.icon-box-success {
+    background-color: var(--success-bg-light);
+    color: var(--success-color);
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+
+.text-success {
+    color: var(--success-color) ;
+}
+
+/* زر Get Home Valuation الأخضر */
+.btn-success-solid {
+    background-color: var(--success-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: background-color 0.2s ease, transform 0.1s;
+}
+
+.btn-success-solid:hover {
+    background-color: var(--success-hover);
+    color: white;
+}
+
+.btn-success-solid:active {
+    transform: scale(0.98);
+}
+
+#testimonialCarousel {
+    max-width: 850px;
+    position: relative;
+    padding: 0 50px;
+}
+
+.testimonial-card {
+    max-width: 700px;
+    border: none;
+}
+
+
+.custom-carousel-btn {
+    width: 60px ;
+    height: 60px ;
+    top: 50% ;
+    transform: translateY(-50%);
+    opacity: 0.85 ;
+    z-index: 20 ; 
+}
+
+.custom-carousel-btn:hover {
+    opacity: 1 ;
+}
+
+
+.carousel-nav-circle {
+    width: 44px;
+    height: 44px;
+    border: 1.5px solid rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.08);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    color: #ffffff;
+    font-size: 15px;
+}
+
+.custom-carousel-btn:hover .carousel-nav-circle {
+    background: rgba(255, 255, 255, 0.25);
+    border-color: #ffffff;
+    transform: scale(1.05);
+}
+
+
+.carousel-control-prev {
+    left: -35px ;
+}
+
+.carousel-control-next {
+    right: -35px ;
+}
+
+
+.custom-indicators button {
+    width: 8px ;
+    height: 8px ;
+    border-radius: 50% ;
+    background-color: rgba(255, 255, 255, 0.4) ;
+    border: none ;
+    margin: 0 6px;
+    transition: all 0.3s ease;
+}
+
+.custom-indicators button.active {
+    background-color: #ffffff ;
+    transform: scale(1.3);
+}
+
+
+.carousel-item {
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.6s ease-in-out ;
+}
+
+
+@media (max-width: 768px) {
+    #testimonialCarousel {
+        padding: 0 10px;
+    }
+    .carousel-control-prev {
+        left: -10px ;
+    }
+    .carousel-control-next {
+        right: -10px ;
+    }
+    .carousel-nav-circle {
+        width: 36px;
+        height: 36px;
+        font-size: 13px;
+    }
+}
+.gradient-text {
+    background: linear-gradient(to right, #8a2be2 0%, #a811ff 40%, #d946ef 65%, #f97316 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    text-fill-color: transparent;
+    display: inline-block; 
+    font-weight: 800; 
+}
+.faq-title-purple {
+    color: #7d12ff 
+    font-weight: 800;
+}
+.faq-accordion .accordion-button:focus {
+    box-shadow: none;
+    border-color: rgba(0, 0, 0, 0.1);
+}
+
+
+.faq-accordion .accordion-button:not(.collapsed) {
+    background-color: #ffff;
+    color: #2b1055 ; 
+}
+
+
+.faq-accordion .accordion-item {
+    overflow: hidden;
+    background-color: #fff;
+}
+
+.text-purple { 
+    color: #7d12ff ;
+ }
+
+.text-orange { color: #fd7e14;
+ }
+
+.bg-purple-light {
+     background-color: #f3e8ff ;
+ }
+.bg-orange-light {
+     background-color: #fff3cd ; 
+}
+
+
+.contact-top-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.contact-top-card:hover {
+    transform: translateY(-5px);
+}
+
+
+.btn-purple {
+    background-color: #7d12ff;
+    color: white;
+    border: none;
+}
+.btn-purple:hover {
+    background-color: #640ed6;
+    color: white;
+}
+
+
+.btn-purple-gradient {
+    background: linear-gradient(135deg, #7d12ff 0%, #ff7b00 100%);
+    border: none;
+    transition: opacity 0.2s ease;
+}
+.btn-purple-gradient:hover {
+    opacity: 0.9;
+}
+
+
+.form-control::placeholder {
+    color: #a0aec0;
+}
+.form-control:focus, .form-select:focus {
+    background-color: #f8f9fa;
+    box-shadow: 0 0 0 2px rgba(125, 18, 255, 0.2);
+    outline: none;
+}
+/* Footer Custom Styles */
+.border-white-10 {
+    border-color: rgba(255, 255, 255, 0.1) ;
+}
+
+.footer-social-tile {
+    background-color: rgba(255, 255, 255, 0.1);
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.footer-social-tile:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+
+.fs-7 {
+    font-size: 0.8rem;
+}
